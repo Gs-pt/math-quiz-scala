@@ -8,7 +8,7 @@ object Hello extends App {
     case 2 => ("Is 13*9 equal to 117?", true)
     case 3 => ("Is (5*6)*12 equal to 360?", true)
     case 4 => ("Is 5*(5+9) equal to 34?", false)
-    case 5 => ("Is 4*9+1 equal to 28?", true)
+    case 5 => ("Is 4*9+1 equal to 28?", false)
     case 6 => ("Is 234 a fibonacci number?", false)
     case _ => ("Unknown question", false)
   }
