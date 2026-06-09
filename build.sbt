@@ -4,7 +4,7 @@ lazy val root = project
   .in(file("."))
   .settings(
     name := "math-game",
-    version := "1.0",
+    version := "1.1",
 
     scalaVersion := scala3Version,
 
