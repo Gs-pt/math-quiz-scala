@@ -1,5 +1,5 @@
-import javax.swing._
-import java.awt._
+import javax.swing.*
+import java.awt.*
 
 object Hello extends App {
   // return tuple (prompt, correctAnswer)
